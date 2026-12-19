@@ -56,10 +56,10 @@
 <div class="row"><span><b>LLM Intern</b></span><b>May 2026 – Aug 2026</b></div>
 <div class="it">Sudha Gopalakrishnan Brain Centre (SGBC), IIT Madras</div>
 <ul>
-<li>Converted research notebooks into production FastAPI services, including a Milvus-backed similarity heatmap API.</li>
-<li>Built async job processing with Celery and Redis (submit, status, result, cancel, cleanup) so long inference no longer blocked the API.</li>
-<li>Integrated MLflow APIs for training and inference tracking in a Dockerised backend; added Redis caching to cut UI latency.</li>
-<li>Sped up 3D similarity search with normalised-embedding matrix multiplication and a thread-safe cache over ~22 GB of embeddings.</li>
+<li>Researched embedding similarity search in notebooks, then converted my research into production FastAPI services, including a Milvus-backed similarity heatmap API.</li>
+<li>Built Celery and Redis async job processing (submit, status, cancel, cleanup) so long inference no longer blocked the API.</li>
+<li>Integrated MLflow APIs for training and inference tracking in a Dockerised backend; added Redis caching.</li>
+<li>Sped up 3D similarity search with normalised-embedding matrix multiplication and a thread-safe ~22 GB cache.</li>
 <li>Modularised the service into clean layers, benchmarked HTTP parsers (h11 vs httptools) and documented the async design.</li>
 </ul>
 
