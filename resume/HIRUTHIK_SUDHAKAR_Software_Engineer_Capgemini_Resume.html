@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hiruthik Sudhakar - Software Engineer Resume (Capgemini Exceller)</title>
+<style>
+  @page { size: A4; margin: 9mm 12mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Latin Modern Roman", "CMU Serif", Georgia, "Times New Roman", serif; font-size: 9.8pt; line-height: 1.24; color: #000; margin: 0; }
+  a { color: #000; text-decoration: underline; }
+  .name { text-align: center; font-size: 22pt; font-variant: small-caps; letter-spacing: .5px; margin: 0; }
+  .sub { text-align: center; font-size: 9.6pt; margin-top: 2px; }
+  h2 { font-variant: small-caps; font-size: 12pt; margin: 6px 0 2px; border-bottom: 1px solid #000; padding-bottom: 1px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .it { font-style: italic; font-size: 9.6pt; }
+  ul { margin: 1px 0 4px 0; padding-left: 16px; }
+  li { margin: 0 0 1px; }
+  ul.sk { list-style: none; padding-left: 4px; }
+  p { margin: 0; }
+  .gap { height: 3px; }
+</style>
+</head>
+<body>
+<h1 class="name">Hiruthik Sudhakar</h1>
+<div class="sub">Yeswanthpur, Bangalore, Karnataka</div>
+<div class="sub">+91-7406295780 &nbsp;|&nbsp; <a href="mailto:hiruthiksudhakar18@gmail.com">hiruthiksudhakar18@gmail.com</a> &nbsp;|&nbsp; LinkedIn: <a href="https://linkedin.com/in/hiruthik-sudhakar/">hiruthik-sudhakar</a> &nbsp;|&nbsp; GitHub: <a href="https://github.com/HIRU-VIRU">HIRU-VIRU</a> &nbsp;|&nbsp; <a href="https://my-portfolio-dusky-ten.vercel.app/">Portfolio</a></div>
+
+<h2>Summary</h2>
+<p>Software engineer and dual-degree student (B.Tech AI &amp; ML at Saveetha, graduating 2027; B.Sc Data Science at IIT Madras) who ships production backend and AI systems. Turned research code into Dockerised FastAPI services with async job processing at IIT Madras's SGBC, and now builds an agentic NL2SQL platform at Solverminds. Strong in Python, REST APIs, databases and deployment, with national-level hackathon results. Open to any location, role or shift.</p>
+
+<h2>Education</h2>
+<div class="row"><span><b>Saveetha Engineering College</b></span><b>June 2023 – Sept 2027</b></div>
+<div class="row"><span class="it">Bachelor of Technology in Artificial Intelligence &amp; Machine Learning</span><span class="it">CGPA: 8.52</span></div>
+<div class="gap"></div>
+<div class="row"><span><b>Indian Institute of Technology, Madras</b></span><b>May 2024 – Sept 2028</b></div>
+<div class="row"><span class="it">Bachelor of Science in Data Science and Applications</span><span class="it">CGPA: 8.63</span></div>
+
+<h2>Technical Skills</h2>
+<ul class="sk">
+<li><b>Languages:</b> Python, Java, C, SQL</li>
+<li><b>Backend &amp; APIs:</b> FastAPI, Flask, Django, REST APIs, Celery, Async Job Processing, Caching, React (dashboards)</li>
+<li><b>Databases:</b> PostgreSQL, MySQL, MongoDB, Redis, Milvus, Weaviate, ChromaDB, FAISS</li>
+<li><b>Cloud, DevOps &amp; Tools:</b> AWS (EC2, S3), Docker, CI/CD, Git, Linux, MLflow, Langfuse, PySpark, ETL Pipelines</li>
+<li><b>AI &amp; ML:</b> LangGraph, LangChain, RAG, Multi-Agent Systems, NL2SQL, PyTorch, NLP, OpenAI GPT-4, Gemini</li>
+</ul>
+
+<h2>Experience</h2>
+<div class="row"><span><b>AI Engineer Intern</b></span><b>Aug 2026 – Present</b></div>
+<div class="it">Solverminds</div>
+<ul>
+<li>Building Astra, an agentic chatbot orchestrated with LangGraph that answers enterprise data questions.</li>
+<li>Developing an NL2SQL pipeline that turns natural-language questions into executable SQL queries.</li>
+<li>Integrating the Weaviate vector database for semantic retrieval of schema and domain context.</li>
+<li>Tracing, debugging and evaluating workflows end to end with Langfuse observability.</li>
+</ul>
+<div class="row"><span><b>LLM Intern</b></span><b>May 2026 – Aug 2026</b></div>
+<div class="it">Sudha Gopalakrishnan Brain Centre (SGBC), IIT Madras</div>
+<ul>
+<li>Converted research notebooks into production FastAPI services, including a Milvus-backed similarity heatmap API.</li>
+<li>Built async job processing with Celery and Redis (submit, status, result, cancel, cleanup) so long inference no longer blocked the API.</li>
+<li>Integrated MLflow APIs for training and inference tracking in a Dockerised backend; added Redis caching to cut UI latency.</li>
+<li>Sped up 3D similarity search with normalised-embedding matrix multiplication and a thread-safe cache over ~22 GB of embeddings.</li>
+<li>Modularised the service into clean layers, benchmarked HTTP parsers (h11 vs httptools) and documented the async design.</li>
+</ul>
+
+<h2>Projects</h2>
+<div class="row"><span><b>VerifyX AI – Multi-Agent Background Verification</b> | FastAPI, LangGraph, React, PostgreSQL, Redis</span><b><a href="https://github.com/HIRU-VIRU/VerifyX-AI">GitHub</a></b></div>
+<ul>
+<li>Designed 6 parallel agents verifying identity, employment and documents, and flagging fraud, behind an async FastAPI backend.</li>
+<li>Reduced simulated verification turnaround from 20 days to seconds with confidence scores up to 97%.</li>
+<li>Streamed live progress to a React dashboard using Redis and MinIO.</li>
+</ul>
+<div class="row"><span><b>SkillSync – AI Resume Screening</b> | FastAPI, Gemini 2.5, ChromaDB, React, PostgreSQL</span><b><a href="https://github.com/HIRU-VIRU/skil-sync-fullstack">GitHub</a></b></div>
+<ul>
+<li>Built a full-stack RAG screener that ranks 500 anonymised resumes against a job description in 90 seconds.</li>
+<li>Combined vector retrieval with reranking, plus multi-LLM fallback and API key rotation for reliable high-volume runs.</li>
+</ul>
+<div class="row"><span><b>M&amp;A Due Diligence Agent – Agentic RAG</b> | LangGraph, GPT-4, ChromaDB, LangChain, DeepEval</span><b><a href="https://github.com/HIRU-VIRU/M-A_analysis_rag">GitHub</a></b></div>
+<ul>
+<li>Built agentic RAG over 10,000+ documents with Financial, Legal and Operational agents, cutting analysis from months to hours; evaluated with DeepEval.</li>
+</ul>
+
+<h2>Achievements, Leadership &amp; Certifications</h2>
+<ul>
+<li>Smart India Hackathon 2025 national finalist; Top 10 at Kyndryl x AWS AI Ascend 2026; Top 40 of 200+ at GenAIVersity 2025 and Top 40 at Hack.io 2025.</li>
+<li>Organised the Code Jigsaw Challenge (Oct 2025); First Place, paper presentation "Influence of Mathematics in Engineering".</li>
+<li>Certifications: AWS Cloud Practitioner &amp; Technical Essentials; NLP Specialization (DeepLearning.AI); PyTorch Foundations; HackerRank SQL (Advanced); UiPath Developer Associate.</li>
+</ul>
+</body>
+</html>
