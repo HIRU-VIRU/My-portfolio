@@ -138,6 +138,27 @@ export const certificates: Certificate[] = [
     image: "/images/My-Certifications/iitm_topper_badges.png",
     link: "/images/My-Certifications/iitm_topper_badges.png"
   },
+  {
+    id: 24,
+    title: "Advanced Certificate - Programming and Application Development",
+    issuer: "IIT Madras",
+    image: "/images/My-Certifications/iitm_advanced_programming_application_development.png",
+    link: "/images/My-Certifications/iitm_advanced_programming_application_development.png"
+  },
+  {
+    id: 25,
+    title: "Advanced Certificate - Machine Learning and Data Science",
+    issuer: "IIT Madras",
+    image: "/images/My-Certifications/iitm_advanced_machine_learning_data_science.png",
+    link: "/images/My-Certifications/iitm_advanced_machine_learning_data_science.png"
+  },
+  {
+    id: 26,
+    title: "Diploma in Programming - Course Completion Letter",
+    issuer: "IIT Madras",
+    image: "/images/My-Certifications/iitm_diploma_programming_completion_letter.png",
+    link: "/images/My-Certifications/iitm_diploma_programming_completion_letter.png"
+  },
   // HackerRank Certificates
   {
     id: 19,
