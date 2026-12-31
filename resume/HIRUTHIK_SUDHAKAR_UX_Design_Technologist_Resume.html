@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hiruthik Sudhakar - UX Design Technologist Resume</title>
+<style>
+  @page { size: A4; margin: 9mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 8.7pt; line-height: 1.36; color: #1b1f23; margin: 0; }
+  a { color: inherit; text-decoration: none; border-bottom: .6px solid #8aa5a5; }
+  header { margin-bottom: 7px; }
+  h1 { font-size: 21pt; font-weight: 700; letter-spacing: -.4px; line-height: 1.1; margin: 0; color: #0b3b3c; }
+  .role { font-size: 10pt; font-weight: 500; color: #0b3b3c; margin: 2px 0 4px; }
+  .contact { font-size: 8.4pt; color: #3d474d; }
+  h2 { font-size: 9.6pt; font-weight: 700; color: #0b3b3c; margin: 8px 0 3px; padding-bottom: 2px; border-bottom: 1px solid #b9c9c9; }
+  h3 { font-size: 9pt; font-weight: 600; margin: 0; }
+  h3 span { font-weight: 400; color: #3d474d; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 4px; }
+  .row > :last-child { white-space: nowrap; font-size: 8.4pt; color: #3d474d; }
+  ul { margin: 1px 0 0; padding: 0; list-style: none; }
+  li { margin: 0 0 1px; padding-left: 12px; position: relative; }
+  li::before { content: ""; position: absolute; left: 2px; top: .56em; width: 3.4px; height: 3.4px; border-radius: 50%; background: #3f6f70; }
+  p { margin: 0; }
+  .sk p { margin-bottom: 1.5px; }
+  b { font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+<h1>Hiruthik Sudhakar</h1>
+<p class="role">AI and data student who designs and builds user interfaces</p>
+<p class="contact">Bangalore, India &nbsp;|&nbsp; +91-7406295780 &nbsp;|&nbsp; <a href="mailto:hiruthiksudhakar18@gmail.com">hiruthiksudhakar18@gmail.com</a> &nbsp;|&nbsp; <a href="https://my-portfolio-dusky-ten.vercel.app/">Portfolio</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/hiruthik-sudhakar/">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/HIRU-VIRU">GitHub</a></p>
+</header>
+
+<h2>Summary</h2>
+<p>AI &amp; ML undergraduate graduating in 2027 who designs and builds the interfaces people use to work with complex AI systems. Turned brain-imaging research notebooks into interactive viewer tools at IIT Madras, and now builds a chatbot that lets people query enterprise data in plain language. Looking to bring front-end craft and AI fluency to healthcare UX.</p>
+
+<h2>Experience</h2>
+<div class="row"><h3>AI Engineer Intern, <span>Solverminds</span></h3><span>Aug 2026 – Present</span></div>
+<ul>
+<li>Building Astra, a chatbot that answers questions over enterprise documents and databases, using LangGraph and RAG.</li>
+<li>Developing its natural-language-to-SQL module, so users can ask for data in everyday words instead of writing queries.</li>
+<li>Tracing conversations in Langfuse to debug where answers go wrong; adding Weaviate and Neo4j to improve retrieval.</li>
+</ul>
+<div class="row"><h3>LLM Intern, <span>Sudha Gopalakrishnan Brain Centre (SGBC), IIT Madras</span></h3><span>May 2026 – Aug 2026</span></div>
+<ul>
+<li>Built the Brain Tile Discovery plugin, an interactive panel inside a clinical imaging viewer that replaced a notebook-only workflow for mapping brain-tissue tiles across zoom levels.</li>
+<li>Structured its results from overview to detail: a run summary table, level-by-level coverage maps, and on-slide highlights when a tile is selected.</li>
+<li>Built the WSI Protein Discovery plugin flow: pick a query by tile, image or coordinates, set the zoom range, then run it manually or automatically, with matches coloured by similarity.</li>
+<li>Moved long-running slide analysis to background jobs with visible status (queued, running, completed, failed), so large jobs no longer blocked other requests; cached model menus to cut interface lag.</li>
+<li>Turned research notebooks into heatmap and 3D similarity services (FastAPI, Milvus, Celery, Redis) for on-screen use.</li>
+</ul>
+
+<h2>Projects</h2>
+<div class="row"><h3>Portfolio Website, <span>interaction and visual design | React, TypeScript, GSAP, Three.js</span></h3><a href="https://my-portfolio-dusky-ten.vercel.app/">Live site</a></div>
+<ul>
+<li>Redesigned the project gallery so visitors can filter 15 projects by domain and switch between grid and list views.</li>
+<li>Set up shared colour variables behind a five-colour accent switcher, and reusable motion components used across the site.</li>
+<li>Designed for different needs and devices: mobile layouts, reduced-motion support and labelled controls.</li>
+<li>Iterated on layout and motion with an AI coding assistant, reviewing and refining spacing, type and mobile behaviour.</li>
+</ul>
+<div class="row"><h3>SkillSync, <span>fairer resume screening (team project) | React, Material UI, FastAPI, PostgreSQL</span></h3><a href="https://github.com/HIRU-VIRU/skil-sync-fullstack">GitHub</a></div>
+<ul>
+<li>Built an anonymised mode that hides personal details from recruiters, to reduce bias when they review candidates.</li>
+<li>Added candidate filters with visible active-filter tags and admin screens for managing users and internships.</li>
+</ul>
+<div class="row"><h3>SafeSight AI, <span>construction-safety dashboard | React, Tailwind CSS, Recharts, YOLO, Flask</span></h3><a href="https://github.com/HIRU-VIRU/SafeSight-AI">GitHub</a></div>
+<ul>
+<li>Designed and built a responsive dashboard that turns live camera detections into hourly trends, alerts and photo evidence, with preset videos for trying it without a camera.</li>
+</ul>
+<div class="row"><h3>PhishGuard Vision, <span>scam protection for older adults (team project) | Chrome extension, Gemini Nano</span></h3><a href="https://github.com/HIRU-VIRU/Mind-Link">GitHub</a></div>
+<ul>
+<li>Inclusive-design hackathon entry: a colour-coded trust score, plain-language rewrites of legal terms and warnings in 10 languages, with AI running on the device to protect privacy.</li>
+</ul>
+<div class="row"><h3>Sree Meditec CRM, <span>medical-equipment business platform (team project) | React, TypeScript, AWS</span></h3><a href="https://github.com/HIRU-VIRU/sreemeditec-crm">GitHub</a></div>
+<ul>
+<li>Moved sign-in, data and live updates from Firebase to AWS (Cognito, Lambda, DynamoDB, AppSync).</li>
+</ul>
+
+<h2>Skills</h2>
+<div class="sk">
+<p><b>Design:</b> Figma, Photoshop, interaction design, responsive layout, typography, colour and theming, motion, data visualisation</p>
+<p><b>Front end:</b> React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Material UI, GSAP, Three.js, Recharts</p>
+<p><b>AI and back end:</b> Python, LangGraph, RAG, prompt design, Gemini, GPT-4, FastAPI, SQL, Redis, Docker, AWS</p>
+</div>
+
+<h2>Education</h2>
+<div class="row"><h3>B.Tech, Artificial Intelligence &amp; Machine Learning, <span>Saveetha Engineering College | CGPA 8.52/10</span></h3><span>June 2023 – Sept 2027</span></div>
+<div class="row"><h3>B.S., Data Science and Applications, <span>Indian Institute of Technology, Madras | CGPA 8.65/10</span></h3><span>May 2024 – Sept 2028</span></div>
+
+<h2>Achievements and Certifications</h2>
+<ul>
+<li>Smart India Hackathon 2025 national finalist; Top 10, Kyndryl x AWS AI Ascend 2026; Top 40 of 200+, GenAIVersity 2025.</li>
+<li>First place, paper presentation (Department of Mathematics, 2023); organised the Code Jigsaw Challenge (2025).</li>
+<li>NLP Specialization (DeepLearning.AI); AWS Cloud Practitioner Essentials; EF SET English Certificate (C1).</li>
+</ul>
+</body>
+</html>
