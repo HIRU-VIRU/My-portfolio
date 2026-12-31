@@ -1,0 +1,178 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\begin{document}
+
+\begin{center}
+    {\Huge \scshape Hiruthik Sudhakar} \\ \vspace{1pt}
+    Yeswanthpur, Bangalore, Karnataka \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ +91-7406295780 ~ 
+    \href{mailto:hiruthiksudhakar18@gmail.com}{\raisebox{-0.2\height}\faEnvelope\ \underline{hiruthiksudhakar18@gmail.com}} ~ 
+    \href{https://linkedin.com/in/hiruthik-sudhakar/}{\raisebox{-0.2\height}\faLinkedin\ \underline{LinkedIn}} ~
+    \href{https://github.com/HIRU-VIRU}{\raisebox{-0.2\height}\faGithub\ \underline{GitHub}} ~
+    \href{https://my-portfolio-dusky-ten.vercel.app/}{\raisebox{-0.2\height}\faGlobe\ \underline{Portfolio}}
+    \vspace{-8pt}
+\end{center}
+
+\section{Summary}
+\small{AI \& ML undergraduate graduating in 2027 who builds user-facing products end to end, from React interfaces to the Python APIs behind them. Turned brain-imaging research into interactive viewer tools at IIT Madras and now builds an enterprise AI chatbot at Solverminds. Keen to apply UI/UX, full-stack and AI skills to healthcare.}
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Saveetha Engineering College}{June 2023 -- Sept 2027}
+      {Bachelor of Technology in Artificial Intelligence \& Machine Learning}{CGPA: 8.52}
+    \resumeSubheading
+      {Indian Institute of Technology, Madras}{May 2024 -- Sept 2028}
+      {Bachelor of Science in Data Science}{CGPA: 8.65}
+  \resumeSubHeadingListEnd
+
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: JavaScript, TypeScript, Python, SQL, HTML, CSS, Java, C} \\
+     \textbf{Frontend Development}{: React, Tailwind CSS, Material UI, Radix UI, GSAP, Three.js, Recharts, Vite} \\
+     \textbf{UI/UX Design}{: Figma, Photoshop, Interaction Design, Responsive Layout, Typography, Theming, Data Visualization} \\
+     \textbf{Backend \& Databases}{: FastAPI, Flask, REST APIs, Celery, Redis, PostgreSQL, MySQL, MongoDB, Milvus, Weaviate} \\
+     \textbf{AI/ML Frameworks}{: LangGraph, LangChain, RAG, NL2SQL, Langfuse, PyTorch, MLflow, YOLO26m} \\
+     \textbf{Cloud \& Tools}{: AWS (EC2, S3, Lambda, DynamoDB), Docker, Git, Linux, CI/CD} \\
+     \textbf{Certifications}{: AWS Cloud Practitioner Essentials, NLP Specialization (DeepLearning.AI), EF SET English (C1)} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {AI Engineer Intern}{Aug 2026 -- Present}
+      {Solverminds}{}
+      \resumeItemListStart
+        \resumeItem{Building Astra, a LangGraph chatbot that helps maritime agencies and shipping-line users work with enterprise data}
+        \resumeItem{Developing NL2SQL and RAG features so users can ask for data and documents in plain language}
+        \resumeItem{Creating chat workflows for bookings, container tracking and schedules in the legacy application}
+        \resumeItem{Tracing and evaluating conversations in Langfuse to find where answers go wrong}
+      \resumeItemListEnd
+    \resumeSubheading
+      {LLM Intern}{May 2026 -- Aug 2026}
+      {Sudha Gopalakrishnan Brain Centre (SGBC), IIT Madras}{Chennai}
+      \resumeItemListStart
+        \resumeItem{Built the Brain Tile Discovery plugin, an interactive viewer panel that maps brain-tissue tiles across zoom levels}
+        \resumeItem{Presented results as summary tables, level-by-level coverage maps and on-slide highlights for selected tiles}
+        \resumeItem{Built a protein-search plugin that takes tile, image or coordinate queries and colours matches by similarity}
+        \resumeItem{Moved slide analysis to Celery and Redis jobs with status tracking, so long runs no longer blocked the API}
+        \resumeItem{Converted research notebooks into FastAPI services for similarity heatmaps and 3D similarity volumes}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/HIRU-VIRU/skil-sync-fullstack}{SkillSync - AI Resume Screening System}} $|$ \emph{React, Material UI, FastAPI, PostgreSQL, ChromaDB}}{Nov 2025}
+          \resumeItemListStart
+            \resumeItem{Built an anonymised review mode that hides personal details to reduce bias in screening}
+            \resumeItem{Developed candidate filters across FastAPI and React, with score sliders and active-filter tags}
+            \resumeItem{Created admin screens and APIs for managing users and internships}
+          \resumeItemListEnd 
+          \vspace{-13pt}
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/HIRU-VIRU/Chandas-game}{Chandas Game - Gamified Sanskrit Learning}} $|$ \emph{React, Tailwind CSS, Radix UI, FastAPI}}{Dec 2025}
+          \resumeItemListStart
+            \resumeItem{Designed a visual learning path with lessons, quizzes, stars and a guide mascot}
+            \resumeItem{Added interface translations in five languages: English, Hindi, Sanskrit, Tamil and Telugu}
+            \resumeItem{Improved lesson screens with sound feedback, clearer progress states and UI refinements}
+          \resumeItemListEnd
+          \vspace{-13pt}
+      \resumeProjectHeading
+          {\textbf{\href{https://github.com/HIRU-VIRU/SafeSight-AI}{SafeSight AI - Construction Safety Monitor}} $|$ \emph{React, Tailwind CSS, Recharts, Flask, YOLO26m}}{2026}
+          \resumeItemListStart
+            \resumeItem{Designed a responsive dashboard showing hourly violation trends, alerts and photo evidence}
+            \resumeItem{Built filters by camera, date and severity, plus preset videos for trying detection without a camera}
+            \resumeItem{Developed the Flask REST API and YOLO26m pipeline that detect missing safety gear in live video}
+          \resumeItemListEnd 
+          \vspace{-5pt}
+    \resumeSubHeadingListEnd
+
+
+\section{Achievements}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item Smart India Hackathon 2025 Grand Finalist; Top 10 at Kyndryl x AWS AI Ascend 2026.
+  \item Top 40 of 200+ teams at GenAIVersity Hackathon 2025, Hyderabad.
+  \item First Place in paper presentation: ``Influence of Mathematics in Engineering.''
+\end{itemize}
+\vspace{-15pt}
+
+
+\end{document}
